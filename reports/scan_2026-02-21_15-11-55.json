@@ -1,0 +1,9 @@
+{
+    "scan_results": {
+        "127.0.0.1": {}
+    },
+    "risk_summary": {
+        "score": 0,
+        "classification": "LOW"
+    }
+}

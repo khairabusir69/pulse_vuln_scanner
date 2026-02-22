@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: pulse-sec
+Version: 1.0.0
+Summary: PULSE - Enterprise Vulnerability Intelligence Engine
+Author: Cyber Defense Research Team
+Requires-Python: >=3.9
+Requires-Dist: requests
+Requires-Dist: reportlab
+Requires-Dist: PyQt6
+Requires-Dist: PyQt6-Charts
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

@@ -1,0 +1,15 @@
+{
+    "scan_results": {
+        "127.0.0.3": {
+            "80": {
+                "service": "http",
+                "version": "",
+                "cves": []
+            }
+        }
+    },
+    "risk_summary": {
+        "score": 0,
+        "classification": "LOW"
+    }
+}

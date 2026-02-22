@@ -1,0 +1,9 @@
+{
+    "scan_results": {
+        "192.168.56.0/24": {}
+    },
+    "risk_summary": {
+        "score": 0,
+        "classification": "LOW"
+    }
+}

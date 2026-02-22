@@ -1,0 +1,20 @@
+{
+    "scan_results": {
+        "127.0.0.1": {
+            "46906": {
+                "service": "unknown",
+                "version": "",
+                "cves": []
+            },
+            "47438": {
+                "service": "unknown",
+                "version": "",
+                "cves": []
+            }
+        }
+    },
+    "risk_summary": {
+        "score": 0,
+        "classification": "LOW"
+    }
+}
