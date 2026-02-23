@@ -40,7 +40,7 @@ Target Input\
 ## Installation
 
 ``` bash
-git clone https://github.com/yourusername/pulse-internal-vuln-scanner.git
+git clone https://github.com/khairabusir69/pulse-internal-vuln-scanner.git
 cd pulse-internal-vuln-scanner
 
 python3 -m venv venv
